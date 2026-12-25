@@ -3,8 +3,8 @@
   "name": "Tinct Official Plugin Repository",
   "description": "Official repository for Tinct plugins",
   "url": "https://raw.githubusercontent.com/jmylchreest/tinct/refs/heads/main/contrib/repository/repository.json",
-  "last_updated": "2026-12-09T00:19:50.604003419Z",
-  "last_pruned": "2026-12-09T00:19:50.603962657Z",
+  "last_updated": "2026-12-25T23:32:08.236517025Z",
+  "last_pruned": "2026-12-25T23:32:08.236461412Z",
   "plugins": {
     "awob": {
       "name": "awob",
@@ -12,6 +12,32 @@
       "description": "Generate awob (animated Wayland Overlay Bar) palette + theme",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-awob_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:d0650cd3f885a35d3e0b5dc46473741402f9423825f3e2e23c8dc9e8854046a0",
+              "size": 4829705,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-awob_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:ff363790442d4492192d9116dd754623d77e17d640409b27df8ace5b619b36f5",
+              "size": 4638418,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-awob_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:b3e1d0ef7462f90ae92a1fda124c7dd66e967c50d66744e45a180317b9d3aa1a",
+              "size": 5108837,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -115,32 +141,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-awob_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:65642379e06dc471fd0c3b308858cf827b905b436137c11bbd1876594ede54cf",
-              "size": 4835620,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-awob_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:4650fea82f6f3f4a80c3b56ca530b62754a218ab3a74618b4a51095a492a872d",
-              "size": 4641559,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-awob_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:1b8c423c3edc690b14c7c2f36feb468e9a4fde92b49bdaa4e4576a8797a4bfab",
-              "size": 5100396,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -150,6 +150,32 @@
       "description": "Send desktop notifications via dunstify or notify-send",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-dunstify_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:9d5a797917d8ed1897a171fbf3694c478f29f6ab1088b99f2243bfefa812029a",
+              "size": 4777483,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-dunstify_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:32e19a7027f27005f44e3da2902ce1a31eca8c4f552c0568fbe6c77796060f48",
+              "size": 4590281,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-dunstify_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:6076a0ea5de2747b78be283b3976c2232b5f3c827bcf5f8965080328a89e5ad7",
+              "size": 5056946,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -253,32 +279,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-dunstify_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:87d7fcb3299abec661a9d3bd16ffc42a880be0e0b71307d5a0923f547bb3f67e",
-              "size": 4784094,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-dunstify_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:801521aaae2c8ec71dd9aa006fa1344ea7391ce148df36d7be0501a16abf1b8f",
-              "size": 4594927,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-dunstify_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:a5088a791b379308972a2f29249507e39a940e64e80fb42c50e44faaae6343c1",
-              "size": 5051193,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -311,6 +311,32 @@
       "description": "Generate keylightd-tray custom CSS theme",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-keylightd-tray_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:f2e21c331c604f39fa526af18119cd43166db324281e15355643ddb5edfa0f3d",
+              "size": 4752718,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-keylightd-tray_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:e9d7bf2b2ca1c22e0f85b2c13199f2bcc6995bca0b239ca23707e88a78044e90",
+              "size": 4563092,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-keylightd-tray_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:9a59d9379dfba1ead1cb7ed3a031cb9fc85ffaeb079baabdf5b085f150575229",
+              "size": 5026571,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -414,32 +440,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-keylightd-tray_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:701374c0aa0a3b77785bc82fd4fc5ba059e8318a032047e9fc9450e47718f70d",
-              "size": 4760745,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-keylightd-tray_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:13c9844def41287e3948b1726a44e59f2ed43ffef68772afbcbe3d6c734c1575",
-              "size": 4566033,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-keylightd-tray_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:5200474b8b4c99e88b22c394e4edf4c4a957f09474cdfccd883bcdd4d61e4ae3",
-              "size": 5018513,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -449,6 +449,32 @@
       "description": "Generate a custom colour palette for the Noctalia shell",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-noctalia_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:50fda31607a930846510810059b684d082c4db5fa17fe0c14be5a2e8ad1ccd26",
+              "size": 4826402,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-noctalia_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:5704c5ba7193da79ba5ed2308ae4793106e8aafd8548038fd4f9d4e725e65a7e",
+              "size": 4634328,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-noctalia_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:0acb72aa27123fc246bcc5da6d5cef98fa2d5e4e150f23c48a0b487b134b9d17",
+              "size": 5104998,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -598,6 +624,50 @@
       "description": "Generate OpenCode theme files",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "darwin_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Darwin_arm64.tar.gz",
+              "checksum": "sha256:e5bc8f61ba21cc3e4d3c86ff77cb076de0045206510c31a7dd444ce19af6fbe5",
+              "size": 4902192,
+              "available": true
+            },
+            "darwin_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Darwin_x86_64.tar.gz",
+              "checksum": "sha256:26fac54aabc13911684d68c219d70fff7743cb8eb49379fad1ae0003d581b4e7",
+              "size": 5280788,
+              "available": true
+            },
+            "freebsd_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Freebsd_arm64.tar.gz",
+              "checksum": "sha256:a62fe48a3be1a1adcf303b7b27e14b75e3a1d9aea246673babe467a9e84578f2",
+              "size": 4649694,
+              "available": true
+            },
+            "freebsd_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Freebsd_x86_64.tar.gz",
+              "checksum": "sha256:d1e7447b630d23d78a2c9b1e90ef7bc49b6583d8dee08b1de35e4b1d5b1c368a",
+              "size": 5125555,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:d7e601b876f561e1ab552d7abce1ce1d79be7d6fc5fca0094a64827c5a40fee1",
+              "size": 4681673,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-opencode_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:106f53f8b0ef6318002ebfeefefab4e6f5df71cf03d400fbaed2a9a63ac1cfe7",
+              "size": 5159121,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -773,50 +843,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "darwin_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Darwin_arm64.tar.gz",
-              "checksum": "sha256:46f96bae4fe4acca90ea3941df8b4fcc09f79ca7125507b3aae91a29792d5690",
-              "size": 4816959,
-              "available": true
-            },
-            "darwin_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Darwin_x86_64.tar.gz",
-              "checksum": "sha256:b1acd91b2e9743198c3068bd0e4e7c315128642d21c80ded0923b4c6111a1e91",
-              "size": 5181572,
-              "available": true
-            },
-            "freebsd_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Freebsd_arm64.tar.gz",
-              "checksum": "sha256:bea4b6a519a88569ef53b6e58b73a1566b8c08a3f24fcc2e76e1f216fcfa1c1a",
-              "size": 4567936,
-              "available": true
-            },
-            "freebsd_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Freebsd_x86_64.tar.gz",
-              "checksum": "sha256:88cdda32adef1e0c564c4d0909dadb249f06e02b6adcee768f605b1fc858f663",
-              "size": 5027029,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:43c1efd0eaf3d8674ae3a952d4ee592ffd933f722181ef15ee1c21b9ffa9e138",
-              "size": 4596783,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-opencode_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:5959583c6e70610959e4f1773a0232c3faa68683475b716da9f515944da06941",
-              "size": 5051254,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -863,6 +889,56 @@
       "description": "Fetch terminal palettes from paletty.dev",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "darwin_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Darwin_arm64.tar.gz",
+              "checksum": "sha256:cb36413705b1673f2bf74fbf2bd64a7cb4c2eac0a532489791de7e355ad1763c",
+              "size": 5023569,
+              "available": true
+            },
+            "darwin_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Darwin_x86_64.tar.gz",
+              "checksum": "sha256:b2bb1d2be40c8035f711ec1cd43adfce6e6bb90d16f2fd3189f743d913f90ee6",
+              "size": 5409180,
+              "available": true
+            },
+            "freebsd_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Freebsd_arm64.tar.gz",
+              "checksum": "sha256:4977659f60fd77537ac24d60b7931821c8a0e5fbfd0af1cadf37253905c3932f",
+              "size": 4764987,
+              "available": true
+            },
+            "freebsd_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Freebsd_x86_64.tar.gz",
+              "checksum": "sha256:34e11eb973cb2dcbf80786eb267832d6f4e0ff2a59689dfbd22664c26aa91228",
+              "size": 5248315,
+              "available": true
+            },
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:f70045a6aa1b8481a8071556ed3838d83dba9aae5ae6af01b3c562a4d19749ea",
+              "size": 4978773,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:f34c4feb8e8952a46d0199aa496b147fa02e866ce78863ea0c1b59a88646b6d2",
+              "size": 4792989,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-paletty_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:6ec2174b4e05aaafdf426e951ddebc39cde7e4984be7f106c1f91f3926d5cde5",
+              "size": 5275342,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1062,56 +1138,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "darwin_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Darwin_arm64.tar.gz",
-              "checksum": "sha256:5197c29a78f2a89d16e64cec94c918cafa9634c8b65c396c2f709b5f3c7111a8",
-              "size": 5026069,
-              "available": true
-            },
-            "darwin_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Darwin_x86_64.tar.gz",
-              "checksum": "sha256:1a0f721bbcc67545f85ce1fe0760021e6ceba867c04089d0d01e98d03c86fc1e",
-              "size": 5398050,
-              "available": true
-            },
-            "freebsd_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Freebsd_arm64.tar.gz",
-              "checksum": "sha256:affa438e491ca8baaeda6503c90fc9dab2329dddcce59c0e102501f9660b1de5",
-              "size": 4771002,
-              "available": true
-            },
-            "freebsd_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Freebsd_x86_64.tar.gz",
-              "checksum": "sha256:9289c304a196c9e1334933bbd7f2b39f9b41f89a350db870e162fc641e8f5894",
-              "size": 5240073,
-              "available": true
-            },
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:2a23b294148ca6e22a3f186cc86eb0357360d79e4eae2916aa911c48940f0156",
-              "size": 4984474,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:215bd340af806a4ff6cd0ba42adf5cf5201dbb9abe7a204f4e54654e20d3c1be",
-              "size": 4795500,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-paletty_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:6f82f9f4145f8b644c2d71f96032a656c0ad05dcac3cb071615bbdc5fd1f94f9",
-              "size": 5266875,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -1121,6 +1147,32 @@
       "description": "Generate Ptyxis terminal colour palette",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-ptyxis_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:dc4a4dcbdf4526539bce5a2e2b6a881f6315a301321dc0c832d552e32ea6fd87",
+              "size": 4825399,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-ptyxis_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:8fb2663fe7e16328b187ca988ced37ad480033ddf73349f067cd0e958381f01b",
+              "size": 4634851,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-ptyxis_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:c22f7c925026197b2d0916bafe54cb2482dadccfa6bdabc278609b24de54013f",
+              "size": 5105485,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1224,32 +1276,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-ptyxis_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:44e6a10ad82757b15ba45576b4bb8f36c0698ecfbf5f26e746544c32f5df1f17",
-              "size": 4832113,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-ptyxis_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:8a1a1afd670aac514568b8d910cd8438d4e8f2442e743d6d6dd48eeccdab3e59",
-              "size": 4638341,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-ptyxis_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:55e83e0953c4d7e62894c910a58e87a99ac29cf39f8a32a2047dc4c75b95b0ea",
-              "size": 5097728,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -1259,6 +1285,44 @@
       "description": "Generate random colour palettes with configurable seed and colour count",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "freebsd_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-random_0.6.3_Freebsd_arm64.tar.gz",
+              "checksum": "sha256:ce52e5211a463afe4fa762f318c0e8363d5430a6aa2855a9976e9510ff98549e",
+              "size": 4527622,
+              "available": true
+            },
+            "freebsd_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-random_0.6.3_Freebsd_x86_64.tar.gz",
+              "checksum": "sha256:a0e6c488804aadebbef57d075da17595561fabc25e9e2f6e391ee38ab8976674",
+              "size": 4992264,
+              "available": true
+            },
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-random_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:acc952fd3835758194374b458cea7a9dd19422d34a93b11b20eea6ef7c20663b",
+              "size": 4746733,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-random_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:8a1a2edf261a8c7c8ad2e3b3d26fad03b6cebb8f4649d2a7a1019b9c05db4d34",
+              "size": 4555266,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-random_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:27c78152a84148a665513bb8d1f2b43cfd62d5428b93bb21cc7b14b2f8c964d7",
+              "size": 5016057,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1410,44 +1474,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "freebsd_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-random_0.4.2_Freebsd_arm64.tar.gz",
-              "checksum": "sha256:79e4cd580913b4564c2fccb5f6eb1be031039c7b4e7d2206c07794eae118c84c",
-              "size": 4532819,
-              "available": true
-            },
-            "freebsd_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-random_0.4.2_Freebsd_x86_64.tar.gz",
-              "checksum": "sha256:85d3421a6620745be380b95b3acb7dcf6d3fca27e0198d3f654747a51d4eff84",
-              "size": 4984392,
-              "available": true
-            },
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-random_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:eb3969ab441f8f767d38fac1d9212693b8cc1d33cd4db4821999c046c46e1883",
-              "size": 4748721,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-random_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:79d47eb20b201e1e071147d6e4e402b82c4a9ec881436d7a7e0c7545bca84a6d",
-              "size": 4559463,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-random_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:d3b60f0a43fb839757245459c94c945fb8a629b100fe11e2ddb7e1f5b89fb823",
-              "size": 5010484,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -1457,6 +1483,32 @@
       "description": "Generate Spicetify color scheme for Spotify theming",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-spicetify_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:803480518a8d83e087f113b2f67ceb64ca73f80fd1acd7774c12ed8ce278d42d",
+              "size": 4783819,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-spicetify_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:44532acdcc7cb55ff1da3e16ed0d313ed3471ef02d174ffba4014f74f5a9af8a",
+              "size": 4591217,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-spicetify_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:8f2780a5596088000e6efb65ebdbebcb7156463882b96550ed48a7007dbc7fb0",
+              "size": 5060451,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1569,6 +1621,44 @@
       "description": "Templater for custom configuration files",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "freebsd_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-templater_0.6.3_Freebsd_arm64.tar.gz",
+              "checksum": "sha256:f28f7d0845ce18d0188e61befef4c4ce5a660bc32b6672784917870d45e53415",
+              "size": 4683586,
+              "available": true
+            },
+            "freebsd_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-templater_0.6.3_Freebsd_x86_64.tar.gz",
+              "checksum": "sha256:8600583f9a3b0f50adea2e7721f98e973109300052f50eb9591df73e32dec99d",
+              "size": 5166416,
+              "available": true
+            },
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-templater_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:dc1e6bd3a412f14264d41bc68501ea8e801f7fa6dca97078e5cf00d30dd85099",
+              "size": 4902950,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-templater_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:81288c18cb833f86b6d755c34a2621a9b19c233080a322c1b822ccac4e3cae7a",
+              "size": 4711771,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-templater_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:e43194e12d343003d543032e235923e677f5846861ba17142fa4e34b1b91e710",
+              "size": 5196449,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1720,44 +1810,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "freebsd_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-templater_0.4.2_Freebsd_arm64.tar.gz",
-              "checksum": "sha256:2b84c5a3a79316be0252385407f2405b9724adc490efe5a4daea72e557e14861",
-              "size": 4689281,
-              "available": true
-            },
-            "freebsd_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-templater_0.4.2_Freebsd_x86_64.tar.gz",
-              "checksum": "sha256:1adce8a5543b4bc666766586ed31fbf5e0e3e47d5fd9dd81ae7fc0cc1b9b6668",
-              "size": 5162273,
-              "available": true
-            },
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-templater_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:5a2485c6a6fb8a1475394fd3cc712e98bdcceb594f0ebe4cd5b03e5c494bbb1e",
-              "size": 4911281,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-templater_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:59e86b5bd6b07beea9521d66ba79101b4c2e2b950e2f377daee23b780a722e46",
-              "size": 4713292,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-templater_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:49c41457dce113bce0006145bd783ffbd067365b9027f025805ab99eb263ad35",
-              "size": 5186266,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -1804,6 +1856,32 @@
       "description": "Generate wob (Wayland Overlay Bar) theme and provide wrapper functionality",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.2.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "linux_arm": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-wob_0.6.3_Linux_armv7.tar.gz",
+              "checksum": "sha256:0a5b253d38abbbbf39ba3a0bf7e9284ac2493a2755475763edcbfbbf1ec2e819",
+              "size": 1323503,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-wob_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:64382c89c9cc51d29b768d04a0bdfb73b92970d7d66fdbe8a731786ee691d595",
+              "size": 1296959,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-wob_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:3536d1c4e44c1453858cb6764c35ea2e56d2d461c06078530f311ea265f9bb01",
+              "size": 1427494,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -1907,32 +1985,6 @@
               "available": true
             }
           }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.2.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "linux_arm": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-wob_0.4.2_Linux_armv7.tar.gz",
-              "checksum": "sha256:0c732ead85013773beff4f95e6e3902eba5c5e335ac6a2a341f731ce91e37fdb",
-              "size": 1328375,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-wob_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:36e6bd506fd4fa908dc502b2be7588a42ad76e76694d02e223835bc1c6b99e64",
-              "size": 1300506,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-wob_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:9732686afe932c550e747848aeef4c21b1f09f6d807142c60ec461c7ff6de7a7",
-              "size": 1427752,
-              "available": true
-            }
-          }
         }
       ]
     },
@@ -1942,6 +1994,50 @@
       "description": "Generate Zed editor theme files",
       "repository": "",
       "versions": [
+        {
+          "version": "0.6.3",
+          "released": "2026-12-25T23:28:00Z",
+          "compatibility": "0.3.0",
+          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.6.3",
+          "downloads": {
+            "darwin_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Darwin_arm64.tar.gz",
+              "checksum": "sha256:abeadf53ebcb6dec52136e78b77aa18bf26039deaa5e5ec68bb1a64c6587b0ac",
+              "size": 4819907,
+              "available": true
+            },
+            "darwin_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Darwin_x86_64.tar.gz",
+              "checksum": "sha256:3cb5f773ee5d9a742bbcf364d1e162140c23a4912a646311797bad7113e992b6",
+              "size": 5189755,
+              "available": true
+            },
+            "freebsd_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Freebsd_arm64.tar.gz",
+              "checksum": "sha256:aa0e36c8f0d731ed024a6060f70e1b7eb82b3998c7168b5f85fc2454d4755d11",
+              "size": 4571376,
+              "available": true
+            },
+            "freebsd_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Freebsd_x86_64.tar.gz",
+              "checksum": "sha256:1cd3db135d28cbc2c28d6c8f3935de4d9537559d11c18ed66dd6c46365042160",
+              "size": 5036429,
+              "available": true
+            },
+            "linux_arm64": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Linux_arm64.tar.gz",
+              "checksum": "sha256:d8b587aca6563060ef2921c671bd4d99f64b6cea1f058a38642294fd68880ffa",
+              "size": 4595290,
+              "available": true
+            },
+            "linux_x86": {
+              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.6.3/tinct-plugin-zed_0.6.3_Linux_x86_64.tar.gz",
+              "checksum": "sha256:040e25ef6b243b57f0beb9e8cd025fcb3d7ab5fec3b81a081d44e4bfdad77bac",
+              "size": 5066071,
+              "available": true
+            }
+          }
+        },
         {
           "version": "0.6.2",
           "released": "2026-12-09T00:15:04Z",
@@ -2114,50 +2210,6 @@
               "url": "https://github.com/jmylchreest/tinct/releases/download/v0.5.0/tinct-plugin-zed_0.5.0_Linux_x86_64.tar.gz",
               "checksum": "sha256:bec1b58033866a5661db0159e9299f71cf513c15174ccfb92ab07cf8fe694818",
               "size": 5046338,
-              "available": true
-            }
-          }
-        },
-        {
-          "version": "0.4.2",
-          "released": "2026-08-14T21:41:26Z",
-          "compatibility": "0.3.0",
-          "changelog_url": "https://github.com/jmylchreest/tinct/releases/tag/v0.4.2",
-          "downloads": {
-            "darwin_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Darwin_arm64.tar.gz",
-              "checksum": "sha256:46147631c837c0a3889ccc12907b581f9bd78e7a472e23bc59267d01c11679cd",
-              "size": 4818932,
-              "available": true
-            },
-            "darwin_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Darwin_x86_64.tar.gz",
-              "checksum": "sha256:f9353ab99ae6c2eb90727758fd0f540986edf7c43c3275ee45be8d672c3e9e5d",
-              "size": 5181757,
-              "available": true
-            },
-            "freebsd_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Freebsd_arm64.tar.gz",
-              "checksum": "sha256:98a1304321e00f32a366129b99be735ab40857823f87d67800e66eb832f9ea42",
-              "size": 4572942,
-              "available": true
-            },
-            "freebsd_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Freebsd_x86_64.tar.gz",
-              "checksum": "sha256:909360bf54475fb9696bf6e6e46f06da23e830097756f767966e6eec91024b5f",
-              "size": 5029386,
-              "available": true
-            },
-            "linux_arm64": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Linux_arm64.tar.gz",
-              "checksum": "sha256:b68d66fcd162e8f1697e8e78c9431b9f30abd2923d5978bd65dc1c59d1d2338e",
-              "size": 4598457,
-              "available": true
-            },
-            "linux_x86": {
-              "url": "https://github.com/jmylchreest/tinct/releases/download/v0.4.2/tinct-plugin-zed_0.4.2_Linux_x86_64.tar.gz",
-              "checksum": "sha256:f5ba62ce175e35814c3f399af386bdfcec613a2640bb481d3ea3c164a191bc8a",
-              "size": 5053782,
               "available": true
             }
           }
